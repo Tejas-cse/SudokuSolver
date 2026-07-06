@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Sudoku Solver Pro (Java Engine)
 
 A full-stack algorithmic Visualization platform using a Java-based solver engine for portability and easy local builds.
@@ -46,3 +47,7 @@ npm run dev
 ```
 
 Have fun solving ultra-fast!
+=======
+# SudokuSolver
+made a sudoku solver game 
+>>>>>>> 377f83fcef14ba897e560a8e9b35c3a77f7d335f
